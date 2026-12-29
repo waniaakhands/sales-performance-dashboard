@@ -4,8 +4,11 @@
 CREATE TABLE orders(
 row_id INT, order_id TEXT, order_date DATE, ship_date DATE,
 ship_mode TEXT, customer_id TEXT, customer_name TEXT, segment TEXT,
-country TEXT, city TEXT, state TEXT, postal_c
-)
+country TEXT, city TEXT, state TEXT, postal_cde TEXT, region TEXT,
+  product_id TEXT, category TEXT, sub_category TEXT, product_name TEXT,
+  sales NUMERIC, quantity INT, discount NUMERIC, profit NUMERIC
+);
+
 
 -- 2. Verify the data import
 SELECT COUNT(*), MIN(order_date), MAX(order_date),
